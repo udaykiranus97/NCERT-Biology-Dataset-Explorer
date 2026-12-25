@@ -1,0 +1,13 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Downloaded textbook PDFs
+NCERT_RAG_DATA/
+*.pdf
+
+# Empty test directory
+empty_dataset/
